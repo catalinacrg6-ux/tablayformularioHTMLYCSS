@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas y Formulario</title>
+</head>
+
+<style>
+.all {
+    display: flex;
+    justify-content: space-between; /* separa izquierda y derecha */
+    align-items: flex-start;
+}
+
+.tabla {
+    width: 50%;
+    border-collapse: collapse;
+}
+
+.formulario {
+    width: 40%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="all">   
+
+    <!-- TABLA (IZQUIERDA) -->
+    <table class="tabla" border="1">
+        <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Fecha de nacimiento</th>
+            <th>Género</th>
+        </tr>
+        <tr>
+            <td>Juan</td>
+            <td>Miranda</td>
+            <td>30/02/1990</td>
+            <td>Masculino</td>
+        </tr>
+        <tr>
+            <td>Brenda</td>
+            <td>Solis</td>
+            <td>25/05/1995</td>
+            <td>Femenino</td>
+        </tr>
+        <tr>
+            <td>Vicente</td>
+            <td>Rodríguez</td>
+            <td>28/10/1992</td>
+            <td>Masculino</td>
+        </tr>
+    </table>
+
+    <!-- FORMULARIO (DERECHA) -->
+    <form class="formulario">
+        <label>Nombre:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Correo Electrónico:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Fecha de Nacimiento:</label><br>
+        <input type="date" required><br><br>
+
+        <label>Género:</label><br>
+        <select required>
+            <option value="">Seleccionar</option>
+            <option>Masculino</option>
+            <option>Femenino</option>
+        </select><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+
+    
+</div>
+
+</body>
+</html>
